@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMeta({
   title: "Free Guides, Checklists & Templates",
   description:
-    "Free PDF guides for South African business owners: SARS and CIPC deadlines, Xero migration, month-end close, payroll compliance, VAT registration and record keeping.",
+    "Free PDF guides for South African businesses: SARS and CIPC deadlines, Xero migration, month-end close, payroll compliance, VAT registration and record keeping.",
   path: "/resources/library",
 });
 
@@ -41,7 +41,7 @@ export default function LibraryPage() {
 
       <section className="shell section">
         <Breadcrumbs trail={trail} />
-        <h1>Guides, checklists and templates</h1>
+        <h1><span className="eyebrow h1-kicker">Free accounting &amp; SARS guides (PDF)</span>Guides, checklists and templates</h1>
         <p className="lede">
           Written by this practice, for South African rules. Free, and yours to keep — we ask for
           your name and email so we know who our readers are.

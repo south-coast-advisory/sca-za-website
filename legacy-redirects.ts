@@ -7,7 +7,7 @@
  * Add to this list, never remove from it: an old URL that stops redirecting
  * is a 404 for every link and bookmark pointing at it.
  */
-export const LEGACY_REDIRECTS = [
+const HTML_REDIRECTS = [
   // Old in-site feedback page, replaced by the review engine on 8 Oct 2026.
   { source: "/share-your-experience", destination: "/review", permanent: true },
   { source: "/index.html", destination: "/", permanent: true },
@@ -45,4 +45,16 @@ export const LEGACY_REDIRECTS = [
   { source: "/hello-world", destination: "/", permanent: true },
   { source: "/Accounting%20Services/:path*", destination: "/", permanent: true },
   { source: "/Accounting Services/:path*", destination: "/", permanent: true },
+];
+
+/**
+ * Every .html redirect again without the extension (28 Nov 2026). Google lists the old
+ * pages as /xero-accounting, /about-us etc., and those returned 404 on the new site.
+ */
+export const LEGACY_REDIRECTS = [
+  ...HTML_REDIRECTS,
+  ...HTML_REDIRECTS.filter((r) => r.source.endsWith(".html") && r.source !== "/index.html" && r.source.replace(/.html$/, "") !== r.destination).map((r) => ({
+    ...r,
+    source: r.source.replace(/\.html$/, ""),
+  })),
 ];

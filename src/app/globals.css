@@ -1440,3 +1440,17 @@ table.data td {
   vertical-align: top;
 }
 table.data tr:last-child td { border-bottom: 0; }
+
+/* Keyphrase line inside an H1, above a slogan (SEO, 28 Nov 2026). */
+.h1-kicker {
+  display: block;
+  width: fit-content;
+  margin-bottom: var(--space-2);
+  font-family: var(--font-body, inherit);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: var(--color-primary);
+}

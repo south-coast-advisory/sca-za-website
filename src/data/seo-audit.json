@@ -1,5 +1,5 @@
 {
- "auditedAt": "2026-10-09T09:29:05.351Z",
+ "auditedAt": "2026-11-28T11:06:30.409Z",
  "total": 36,
  "score": 100,
  "sections": [
@@ -141,9 +141,9 @@
   },
   {
    "url": "/pricing",
-   "title": "What Accounting Costs, and How We Quote",
+   "title": "Accounting Fees in South Africa: How We Quote",
    "score": 100,
-   "words": 552,
+   "words": 557,
    "failed": [],
    "section": "Practice & policies",
    "status": 200
@@ -170,7 +170,7 @@
    "url": "/resources/library",
    "title": "Free Guides, Checklists & Templates | South Coast Advisory",
    "score": 100,
-   "words": 261,
+   "words": 267,
    "failed": [],
    "section": "Guides",
    "status": 200
@@ -224,7 +224,7 @@
    "url": "/privacy",
    "title": "Privacy Notice (POPIA) | South Coast Advisory",
    "score": 100,
-   "words": 979,
+   "words": 1039,
    "failed": [],
    "section": "Practice & policies",
    "status": 200
@@ -242,7 +242,7 @@
    "url": "/services/accounting-bookkeeping",
    "title": "Bookkeeping & Accounting Services, Amanzimtoti",
    "score": 100,
-   "words": 583,
+   "words": 586,
    "failed": [],
    "section": "Services",
    "status": 200
@@ -251,7 +251,7 @@
    "url": "/services/tax",
    "title": "Tax Practitioner Services, KZN South Coast",
    "score": 100,
-   "words": 571,
+   "words": 578,
    "failed": [],
    "section": "Services",
    "status": 200
@@ -260,7 +260,7 @@
    "url": "/services/payroll",
    "title": "Payroll Services & EMP201 Submissions | South Coast Advisory",
    "score": 100,
-   "words": 523,
+   "words": 527,
    "failed": [],
    "section": "Services",
    "status": 200
@@ -269,7 +269,7 @@
    "url": "/services/company-secretarial",
    "title": "CIPC & Company Secretarial Services | South Coast Advisory",
    "score": 100,
-   "words": 461,
+   "words": 467,
    "failed": [],
    "section": "Services",
    "status": 200
@@ -278,7 +278,7 @@
    "url": "/services/advisory-cfo",
    "title": "Virtual CFO & Business Advisory, KZN | South Coast Advisory",
    "score": 100,
-   "words": 376,
+   "words": 383,
    "failed": [],
    "section": "Services",
    "status": 200
@@ -287,7 +287,7 @@
    "url": "/services/business-valuations",
    "title": "Business Valuation Services, Durban South",
    "score": 100,
-   "words": 460,
+   "words": 464,
    "failed": [],
    "section": "Services",
    "status": 200
@@ -296,7 +296,7 @@
    "url": "/services/hr",
    "title": "HR & Employment Support for Small Businesses",
    "score": 100,
-   "words": 346,
+   "words": 352,
    "failed": [],
    "section": "Services",
    "status": 200
@@ -305,7 +305,7 @@
    "url": "/services/property-management",
    "title": "Body Corporate & HOA Management, KZN South Coast",
    "score": 100,
-   "words": 402,
+   "words": 408,
    "failed": [],
    "section": "Services",
    "status": 200

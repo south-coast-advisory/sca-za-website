@@ -8,6 +8,8 @@ export type Service = {
   nav: string;
   title: string;          // <title>
   h1: string;
+  /** Small keyphrase line inside the H1, above the slogan (SEO, 28 Nov 2026). */
+  kicker: string;
   description: string;    // meta description
   /** The 40-60 word passage AI engines can quote. */
   answer: string;
@@ -22,11 +24,12 @@ export type Service = {
 export const services: Service[] = [
   {
     slug: "accounting-bookkeeping",
+    kicker: "Bookkeeping & accounting in Amanzimtoti",
     nav: "Accounting & bookkeeping",
     title: "Bookkeeping & Accounting Services, Amanzimtoti",
     h1: "Reconciled books, monthly management accounts, audit-ready year-ends",
     description:
-      "Monthly bookkeeping, management accounts and annual financial statements for businesses on the KZN South Coast. Run on Xero by a Xero Silver Partner in Amanzimtoti.",
+      "Monthly bookkeeping, management accounts and annual financial statements for KZN South Coast businesses, run on Xero by a Xero Silver Partner in Amanzimtoti.",
     answer:
       "South Coast Advisory keeps your books current in Xero, reconciles your bank accounts monthly, and prepares annual financial statements. You get management accounts you can act on instead of a shoebox reconstructed once a year. Suited to owner-managed businesses on the KZN South Coast that have outgrown a spreadsheet.",
     includes: [
@@ -50,6 +53,7 @@ export const services: Service[] = [
   },
   {
     slug: "tax",
+    kicker: "Tax practitioner on the KZN South Coast",
     nav: "Tax",
     title: "Tax Practitioner Services, KZN South Coast",
     h1: "Income tax, provisional tax and VAT, filed ahead of every SARS deadline",
@@ -77,6 +81,7 @@ export const services: Service[] = [
   },
   {
     slug: "payroll",
+    kicker: "Payroll services in Amanzimtoti",
     nav: "Payroll",
     title: "Payroll Services & EMP201 Submissions",
     h1: "Payroll, PAYE and EMP201 / EMP501 compliance in one monthly service",
@@ -105,6 +110,7 @@ export const services: Service[] = [
   },
   {
     slug: "company-secretarial",
+    kicker: "Company secretarial services, KZN South Coast",
     nav: "Company secretarial",
     title: "CIPC & Company Secretarial Services",
     h1: "CIPC annual returns, beneficial ownership and statutory records, kept current",
@@ -133,6 +139,7 @@ export const services: Service[] = [
   },
   {
     slug: "advisory-cfo",
+    kicker: "Virtual CFO on the KZN South Coast",
     nav: "Advisory & virtual CFO",
     title: "Virtual CFO & Business Advisory, KZN",
     h1: "A part-time CFO: cash flow forecasting, budgets and margin analysis",
@@ -160,6 +167,7 @@ export const services: Service[] = [
   },
   {
     slug: "business-valuations",
+    kicker: "Business valuations, Durban South",
     nav: "Business valuations",
     title: "Business Valuation Services, Durban South",
     h1: "Independent business valuations that stand up to a buyer, a bank or a court",
@@ -187,6 +195,7 @@ export const services: Service[] = [
   },
   {
     slug: "hr",
+    kicker: "HR support for small businesses, KZN",
     nav: "HR & employment",
     title: "HR & Employment Support for Small Businesses",
     h1: "Employment contracts, workplace policies and BCEA-compliant records",
@@ -214,6 +223,7 @@ export const services: Service[] = [
   },
   {
     slug: "property-management",
+    kicker: "Body corporate management, KZN South Coast",
     nav: "Body corporate management",
     title: "Body Corporate & HOA Management, KZN South Coast",
     h1: "Body corporate management: levies, trust accounting, budgets and AGMs",

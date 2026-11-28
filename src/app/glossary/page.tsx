@@ -8,7 +8,7 @@ import { breadcrumbSchema, glossarySchema, pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Accounting, Tax & SARS Glossary (South Africa)",
   description:
-    "Plain-English definitions of South African accounting, tax and payroll terms: EMP201, EMP501, IRP5, provisional tax, VAT201, CIPC annual returns, EBITDA and more.",
+    "Plain-English definitions of South African accounting, tax and payroll terms: EMP201, EMP501, IRP5, provisional tax, VAT201, CIPC returns and more.",
   path: "/glossary",
 });
 

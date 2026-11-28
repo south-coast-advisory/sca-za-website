@@ -64,7 +64,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           }}
         >
           <div>
-            <h1>{service.h1}</h1>
+            <h1><span className="eyebrow h1-kicker">{service.kicker}</span>{service.h1}</h1>
             <p className="lede">{service.description}</p>
             <div style={{ marginTop: "var(--space-8)" }}>
               <AnswerBlock>{service.answer}</AnswerBlock>

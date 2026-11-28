@@ -5,7 +5,7 @@ import { faqsByIds } from "@/content/faq";
 import { breadcrumbSchema, faqSchema, pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "What Accounting Costs, and How We Quote",
+  title: "Accounting Fees in South Africa: How We Quote",
   description:
     "How South Coast Advisory prices monthly accounting, tax, payroll and advisory work for KZN South Coast businesses, and what drives the fee up or down.",
   path: "/pricing",
@@ -71,7 +71,7 @@ export default function PricingPage() {
 
       <section className="shell section">
         <Breadcrumbs trail={trail} />
-        <h1>What this costs, and what drives the number</h1>
+        <h1><span className="eyebrow h1-kicker">Accounting fees, KZN South Coast</span>What this costs, and what drives the number</h1>
         <p className="lede">
           Most accountants will not discuss fees until you are in the room. We would rather tell you
           how we price, so you can work out whether we are in your range before you phone.

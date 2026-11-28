@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Privacy Notice (POPIA)",
   description:
-    "How South Coast Advisory collects, uses, shares and protects personal information under the Protection of Personal Information Act, and how to exercise your rights.",
+    "How South Coast Advisory collects, uses, shares and protects personal information under POPIA, how long we keep it, and how to exercise your rights.",
   path: "/privacy",
 });
 
@@ -203,6 +203,12 @@ export default function PrivacyPage() {
         This website uses only what it needs to work, plus analytics that tell us which pages are
         read. We do not use advertising trackers or sell audience data. Your browser settings let you
         block or delete cookies, and the site will still work if you do.
+      </p>
+      <p>
+        <strong>Our own visit count.</strong> The site also counts page views itself, without
+        cookies: the page, where the visit came from, phone or computer, country and time on the
+        page. No IP address is stored; a scrambled daily code lets us count people rather than pages
+        and cannot be turned back into an IP address. These records are deleted after 13 months.
       </p>
 
       <h2>11. Complaints to the Information Regulator</h2>
