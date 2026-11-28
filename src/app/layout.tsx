@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { Sandy } from "@/components/Sandy";
 import { SiteMotion } from "@/components/SiteMotion";
 import { SmoothScroll } from "@/components/SmoothScroll";
+import { StatsBeacon } from "@/components/StatsBeacon";
 
 /**
  * Arms the reveal animation before the first paint, so content is hidden from
@@ -85,6 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <Footer />
         <Sandy />
+        <StatsBeacon />
       </body>
     </html>
   );

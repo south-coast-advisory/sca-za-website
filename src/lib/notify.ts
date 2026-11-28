@@ -112,5 +112,33 @@ export async function notify(n: Notification): Promise<boolean> {
   }
 }
 
+/**
+ * Sends a ready-made email (the twice-weekly stats report) through the same Resend account.
+ * Returns true only if Resend accepted it; never throws.
+ */
+export async function sendRaw(m: { to: string; subject: string; html: string; text?: string }): Promise<boolean> {
+  const key = process.env.RESEND_API_KEY;
+  if (!key) return false;
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from: process.env.NOTIFY_FROM_EMAIL ?? "South Coast Advisory <website@sca-za.com>",
+        to: [m.to],
+        subject: m.subject,
+        html: m.html,
+        ...(m.text ? { text: m.text } : {}),
+      }),
+      signal: AbortSignal.timeout(10_000),
+    });
+    if (!res.ok) console.error(`sendRaw: Resend ${res.status}`, (await res.text()).slice(0, 200));
+    return res.ok;
+  } catch (err) {
+    console.error("sendRaw failed:", String(err).slice(0, 200));
+    return false;
+  }
+}
+
 export const notifyConfigured = () =>
   Boolean(process.env.RESEND_API_KEY && process.env.NOTIFY_TO_EMAIL);
