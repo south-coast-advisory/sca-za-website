@@ -3,8 +3,8 @@ import { sendRaw } from "@/lib/notify";
 import { buildReport, pruneOld, saDay, statsSecret } from "@/lib/stats";
 import { statsEmail } from "@/lib/stats-email";
 
-/** Neil reads the CPE, SCA Properties and Cabana Mio stats at this address too. */
-const DEFAULT_TO = ["neil@sca-za.com"];
+/** Neil (who reads the CPE, SCA Properties and Cabana Mio stats here too) and Ignatius (28 Nov 2026). */
+const DEFAULT_TO = ["neil@sca-za.com", "ignatius@crmsolutions.app"];
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
